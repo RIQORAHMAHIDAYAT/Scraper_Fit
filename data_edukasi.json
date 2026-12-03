@@ -1,19 +1,84 @@
 [
   {
-    "id": "75b9f969f6d8",
-    "sumber": "gnews.io",
-    "judul": "Kebijakan Tarif Rekreasi dan Kebugaran",
-    "ringkasan": "Kota membekukan tarif rekreasi selama empat tahun ke depan untuk membuat akses berenang dan kebugaran menjadi lebih terjangkau bagi masyarakat.",
+    "id": "aa4f1fd56de5",
+    "sumber": "newsdata.io",
+    "judul": "Persiapan Menjelang Pertandingan Sepak Bola",
+    "ringkasan": "Tim sepak bola Asante Kotoko mempersiapkan diri secara intensif untuk menghadapi pertandingan besar melawan Hearts of Oak meskipun menghadapi beberapa kendala cedera ringan.",
     "tips": [
-      "Manfaatkan fasilitas rekreasi publik yang kini lebih terjangkau.",
-      "Rutin berenang untuk menjaga kebugaran tubuh."
+      "Manfaatkan waktu pemulihan dengan baik sebelum pertandingan penting.",
+      "Tetap fokus pada persiapan fisik dan mental meskipun ada pemain yang mengalami cedera ringan."
     ],
     "kategori": "umum",
-    "gambar": "https://smartcdn.gprod.postmedia.digital/vancouversun/wp-content/uploads/2026/11/png1024-conservatives_305943437.jpg",
-    "link_direct": "https://vancouversun.com/news/city-of-surrey-recreation-services-seniors-youth-free-but-increased-prices-in-other-areas",
+    "gambar": "https://cdn.ghanasoccernet.com/2026/11/stanley-menzo-kotoko-pre-match.jpg",
+    "link_direct": "https://ghanasoccernet.com/stanley-menzo-confident-asante-kotoko-will-be-ready-for-hearts-of-oak-clash-despite-injury-concerns",
     "link_sumber": [
-      "https://vancouversun.com/news/city-of-surrey-recreation-services-seniors-youth-free-but-increased-prices-in-other-areas"
+      "https://ghanasoccernet.com/stanley-menzo-confident-asante-kotoko-will-be-ready-for-hearts-of-oak-clash-despite-injury-concerns"
     ],
-    "updated_at": "2026-12-02 14:15:01"
+    "updated_at": "2026-12-03 18:35:02"
+  },
+  {
+    "id": "aa585f0bb766",
+    "sumber": "gnews.io",
+    "judul": "Perjalanan Aktor Lakshya Menemukan Kenyamanan Melalui Fitness",
+    "ringkasan": "Sebelum berkarier sebagai aktor, Lakshya memiliki latar belakang sebagai seorang pelatih gym dan berhasil menemukan kenyamanan serta ketenangan melalui kebugaran di masa sulitnya.",
+    "tips": [
+      "Jadikan aktivitas kebugaran atau olahraga sebagai sarana untuk menjaga kesehatan mental di masa sulit.",
+      "Pengalaman sebagai pelatih gym dapat menjadi fondasi yang baik untuk membangun disiplin hidup."
+    ],
+    "kategori": "umum",
+    "gambar": "https://c.ndtvimg.com/2026-12/lnemohk77_lakshya_625x300_03_December_26.png?im=FitAndFill,algorithm=dnn,width=1600,height=900",
+    "link_direct": "https://www.ndtv.com/entertainment/lakshya-reveals-the-unusual-advice-he-got-in-bollywood-date-someone-relevant-12410480",
+    "link_sumber": [
+      "https://www.ndtv.com/entertainment/lakshya-reveals-the-unusual-advice-he-got-in-bollywood-date-someone-relevant-12410480"
+    ],
+    "updated_at": "2026-12-03 18:35:02"
+  },
+  {
+    "id": "d7b5634ae8b2",
+    "sumber": "gnews.io",
+    "judul": "Performa Konsisten Marc Leishman di Australia Open",
+    "ringkasan": "Marc Leishman berhasil menempatkan dirinya di jajaran pimpinan klasemen turnamen golf Australia Open berkat persiapan dan konsistensinya selama tujuh minggu terakhir.",
+    "tips": [
+      "Jaga konsistensi latihan dalam beberapa minggu menjelang turnamen penting.",
+      "Evaluasi performa secara berkala untuk bersaing di tingkat atas."
+    ],
+    "kategori": "umum",
+    "gambar": "https://images.7news.com.au/publication/C-23248444/279011545ea9f9a12be982074393c0f28c05245c-16x9-x0y2w1280h720.jpg?imwidth=1200",
+    "link_direct": "https://7news.com.au/sport/golf/marc-leishman-makes-hot-start-to-australian-open-after-new-fitness-regime-for-my-kids-and-wife-c-23248444",
+    "link_sumber": [
+      "https://7news.com.au/sport/golf/marc-leishman-makes-hot-start-to-australian-open-after-new-fitness-regime-for-my-kids-and-wife-c-23248444"
+    ],
+    "updated_at": "2026-12-03 18:35:02"
+  },
+  {
+    "id": "3bb3acfed0ca",
+    "sumber": "gnews.io",
+    "judul": "Peluang Kedua Mantan Pemain NFL di Los Angeles Chargers",
+    "ringkasan": "Artikel ini membahas mengenai mantan running back New York Giants yang mendapatkan kesempatan kedua untuk bermain di NFL setelah menjalani sesi latihan bersama Los Angeles Chargers. Informasi ini menyoroti perkembangan karier atlet profesional di dunia sepak bola Amerika.",
+    "tips": [],
+    "kategori": "kardio",
+    "gambar": "https://heavy.com/wp-content/uploads/2026/10/arizona-cardinals-v-new-york-giants-east-rutherford-new-jersey-october-31-e1792688414571.jpg?quality=65&strip=all",
+    "link_direct": "https://heavy.com/sports/nfl/new-york-giants/ex-rb-second-chance-chargers-workout/",
+    "link_sumber": [
+      "https://heavy.com/sports/nfl/new-york-giants/ex-rb-second-chance-chargers-workout/"
+    ],
+    "updated_at": "2026-12-03 18:35:02"
+  },
+  {
+    "id": "8666ffc8a5c3",
+    "sumber": "gnews.io",
+    "judul": "Persiapan Vizag Marathon 2026",
+    "ringkasan": "Vizag Runners Society bersiap menyelenggarakan edisi terbaru Sandhya Marines Vizag Marathon 2026 untuk para atlet dan pecinta lari jarak jauh. Ajang ini didukung oleh iFinish sebagai platform pendaftaran resmi untuk memperkuat posisi Visakhapatnam sebagai destinasi lari.",
+    "tips": [
+      "Lakukan latihan lari jarak jauh secara teratur untuk persiapan maraton.",
+      "Gunakan platform pendaftaran resmi seperti iFinish untuk mendaftar ajang lari."
+    ],
+    "kategori": "kardio",
+    "gambar": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTgwOTI1OGQwLWVlZDctMTFmMS1iZjQ2LThmMTIyOWM0OWE3YS5qcGc=",
+    "link_direct": "https://www.tribuneindia.com/news/business/sandhya-marines-vizag-marathon-2026-and-ifinish-unite-to-deliver-a-seamless-race-experience/",
+    "link_sumber": [
+      "https://www.tribuneindia.com/news/business/sandhya-marines-vizag-marathon-2026-and-ifinish-unite-to-deliver-a-seamless-race-experience/"
+    ],
+    "updated_at": "2026-12-03 18:35:02"
   }
 ]
