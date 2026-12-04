@@ -1,84 +1,90 @@
 [
   {
-    "id": "aa4f1fd56de5",
+    "id": "c0c72c332377",
     "sumber": "newsdata.io",
-    "judul": "Persiapan Menjelang Pertandingan Sepak Bola",
-    "ringkasan": "Tim sepak bola Asante Kotoko mempersiapkan diri secara intensif untuk menghadapi pertandingan besar melawan Hearts of Oak meskipun menghadapi beberapa kendala cedera ringan.",
+    "judul": "Eliud Kipchoge Bergabung dalam Lari 2 Kilometer di Shanghai",
+    "ringkasan": "Legenda maraton Eliud Kipchoge bersama sekitar 45 pelari lainnya mengikuti sesi lari sejauh 2 kilometer di sepanjang kawasan tepi laut Sungai Huangpu, Shanghai.",
     "tips": [
-      "Manfaatkan waktu pemulihan dengan baik sebelum pertandingan penting.",
-      "Tetap fokus pada persiapan fisik dan mental meskipun ada pemain yang mengalami cedera ringan."
+      "Lakukan pemanasan yang cukup sebelum memulai lari jarak pendek.",
+      "Manfaatkan area tepi perairan yang datar dan terbuka untuk lari santai."
     ],
     "kategori": "umum",
-    "gambar": "https://cdn.ghanasoccernet.com/2026/11/stanley-menzo-kotoko-pre-match.jpg",
-    "link_direct": "https://ghanasoccernet.com/stanley-menzo-confident-asante-kotoko-will-be-ready-for-hearts-of-oak-clash-despite-injury-concerns",
+    "gambar": "https://obj.shine.cn/files/2026/12/04/edec7abe-1f68-44af-883c-02ca12789fdf_0.jpg",
+    "link_direct": "https://www.citynewsservice.cn/articles/cns/city-news/general/best-city-best-people-kipchoge-leads-runners-along-shanghais-huangpu-waterfront-gno5ledm",
     "link_sumber": [
-      "https://ghanasoccernet.com/stanley-menzo-confident-asante-kotoko-will-be-ready-for-hearts-of-oak-clash-despite-injury-concerns"
+      "https://www.citynewsservice.cn/articles/cns/city-news/general/best-city-best-people-kipchoge-leads-runners-along-shanghais-huangpu-waterfront-gno5ledm"
     ],
-    "updated_at": "2026-12-03 18:35:02"
+    "updated_at": "2026-12-04 23:37:38"
   },
   {
-    "id": "aa585f0bb766",
+    "id": "dd3dd75c7774",
     "sumber": "gnews.io",
-    "judul": "Perjalanan Aktor Lakshya Menemukan Kenyamanan Melalui Fitness",
-    "ringkasan": "Sebelum berkarier sebagai aktor, Lakshya memiliki latar belakang sebagai seorang pelatih gym dan berhasil menemukan kenyamanan serta ketenangan melalui kebugaran di masa sulitnya.",
+    "judul": "Stayfree GoFloRun Rayakan Edisi Ketiga di Mumbai untuk Promosikan Kebugaran dan Kesehatan Menstruasi",
+    "ringkasan": "Ajang Stayfree GoFloRun edisi ketiga di Mumbai sukses mengumpulkan ribuan perempuan untuk mengkampanyekan kesehatan menstruasi, kebugaran, dan kekuatan komunitas. Dipimpin oleh Neha Dhupia dan Anita Lobo, acara ini mendorong perempuan dari berbagai latar belakang untuk merayakan kebugaran.",
     "tips": [
-      "Jadikan aktivitas kebugaran atau olahraga sebagai sarana untuk menjaga kesehatan mental di masa sulit.",
-      "Pengalaman sebagai pelatih gym dapat menjadi fondasi yang baik untuk membangun disiplin hidup."
+      "Ikuti kegiatan lari bersama komunitas untuk meningkatkan motivasi berolahraga.",
+      "Jadikan olahraga sebagai sarana untuk merayakan kekuatan fisik dan kesehatan tubuh.",
+      "Gabungkan edukasi kesehatan seperti kesadaran menstruasi dalam kegiatan kebugaran."
+    ],
+    "kategori": "kekuatan",
+    "gambar": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTczN2Q3ZTQwLWVmZDYtMTFmMS1iZjQ2LThmMTIyOWM0OWE3YS5qcGc=",
+    "link_direct": "https://www.tribuneindia.com/news/business/stayfree-goflorun-celebrates-its-third-edition-in-mumbai-bringing-women-together-for-fitness-empowerment-and-menstrual-health-awareness/",
+    "link_sumber": [
+      "https://www.tribuneindia.com/news/business/stayfree-goflorun-celebrates-its-third-edition-in-mumbai-bringing-women-together-for-fitness-empowerment-and-menstrual-health-awareness/",
+      "https://www.lokmattimes.com/business/stayfree-goflorun-celebrates-third-edition-in-mumbai-to-promote-fitness-and-menstrual-health-a001-w01/"
+    ],
+    "updated_at": "2026-12-04 23:37:38"
+  },
+  {
+    "id": "a4dd9b3c8452",
+    "sumber": "gnews.io",
+    "judul": "Mirabai Chanu Mundur dari Kualifikasi IWF di Doha",
+    "ringkasan": "Atlet angkat besi Mirabai Chanu terpaksa mundur dari Kualifikasi IWF di Doha karena proses adaptasi yang membutuhkan penyesuaian tubuh pada kategori berat badan baru 53kg. Ia fokus membangun kembali kekuatan dan kebugaran fisiknya sebelum melakukan debut kompetitif di divisi tersebut.",
+    "tips": [
+      "Berikan waktu yang cukup bagi tubuh untuk beradaptasi saat mengubah kategori berat atau intensitas latihan.",
+      "Prioritaskan pemulihan dan peningkatan kekuatan fisik secara bertahap.",
+      "Jangan memaksakan diri turun bertanding jika tubuh belum siap sepenuhnya."
+    ],
+    "kategori": "kekuatan",
+    "gambar": "https://img.etimg.com/thumb/msid-136451654,width-1200,height-900,imgsize-80756,overlay-economictimes/articleshow.jpg",
+    "link_direct": "https://economictimes.indiatimes.com/news/sports/other-sports/mirabai-chanu-withdraws-from-la-olympics-qualifier-53kg-debut-delayed/articleshow/136451475.cms",
+    "link_sumber": [
+      "https://economictimes.indiatimes.com/news/sports/other-sports/mirabai-chanu-withdraws-from-la-olympics-qualifier-53kg-debut-delayed/articleshow/136451475.cms"
+    ],
+    "updated_at": "2026-12-04 23:37:38"
+  },
+  {
+    "id": "7fc82cc45e41",
+    "sumber": "gnews.io",
+    "judul": "Kelas Latihan Pagi Hari di Taman Bermain",
+    "ringkasan": "Kelas latihan fisik di pagi hari seperti Cars Land Lightning Drills menjadi salah satu rahasia terbaik untuk tetap bugar di taman bermain. Olahraga pagi dapat menjadi cara menyenangkan untuk memulai aktivitas dan menjaga kebugaran tubuh.",
+    "tips": [
+      "Coba lakukan sesi latihan fisik di pagi hari untuk meningkatkan energi.",
+      "Manfaatkan suasana tempat rekreasi atau luar ruangan untuk berolahraga dengan menyenangkan."
     ],
     "kategori": "umum",
-    "gambar": "https://c.ndtvimg.com/2026-12/lnemohk77_lakshya_625x300_03_December_26.png?im=FitAndFill,algorithm=dnn,width=1600,height=900",
-    "link_direct": "https://www.ndtv.com/entertainment/lakshya-reveals-the-unusual-advice-he-got-in-bollywood-date-someone-relevant-12410480",
+    "gambar": "https://ca-times.brightspotcdn.com/dims4/default/7b4d59e/2147483647/strip/true/crop/1499x787+0+103/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F24%2Fa6%2Fc2a0fe4f48b2a5de233b48966458%2Fdisneys-california-adventure-54.jpg",
+    "link_direct": "https://www.latimes.com/travel/story/2026-12-04/most-elite-disneyland-experience-ive-ever-had-cost-just-40-with-catch",
     "link_sumber": [
-      "https://www.ndtv.com/entertainment/lakshya-reveals-the-unusual-advice-he-got-in-bollywood-date-someone-relevant-12410480"
+      "https://www.latimes.com/travel/story/2026-12-04/most-elite-disneyland-experience-ive-ever-had-cost-just-40-with-catch"
     ],
-    "updated_at": "2026-12-03 18:35:02"
+    "updated_at": "2026-12-04 23:37:38"
   },
   {
-    "id": "d7b5634ae8b2",
+    "id": "9e07f908190b",
     "sumber": "gnews.io",
-    "judul": "Performa Konsisten Marc Leishman di Australia Open",
-    "ringkasan": "Marc Leishman berhasil menempatkan dirinya di jajaran pimpinan klasemen turnamen golf Australia Open berkat persiapan dan konsistensinya selama tujuh minggu terakhir.",
+    "judul": "Rutinitas Latihan Fisik Mikayla Demaiter",
+    "ringkasan": "Influencer Mikayla Demaiter membagikan momen saat dirinya melakukan sesi latihan fisik yang melelahkan dengan mengenakan pakaian olahraga serba merah. Aktivitas ini menunjukkan pentingnya menjaga rutinitas latihan untuk kebugaran tubuh.",
     "tips": [
-      "Jaga konsistensi latihan dalam beberapa minggu menjelang turnamen penting.",
-      "Evaluasi performa secara berkala untuk bersaing di tingkat atas."
+      "Tetap rutin melakukan sesi latihan fisik yang intens untuk membakar kalori.",
+      "Gunakan pakaian olahraga yang nyaman dan percaya diri saat beraktivitas fisik."
     ],
     "kategori": "umum",
-    "gambar": "https://images.7news.com.au/publication/C-23248444/279011545ea9f9a12be982074393c0f28c05245c-16x9-x0y2w1280h720.jpg?imwidth=1200",
-    "link_direct": "https://7news.com.au/sport/golf/marc-leishman-makes-hot-start-to-australian-open-after-new-fitness-regime-for-my-kids-and-wife-c-23248444",
+    "gambar": "https://www.thesun.co.uk/wp-content/uploads/2026/12/JF-SPORT-Demaiter.jpg?quality=90&strip=all&w=1920&h=1080&crop=1",
+    "link_direct": "https://www.thesun.co.uk/sport/41260693/mikayla-demaiter-busty-workout-outfit-worlds-sexiest-hockey/",
     "link_sumber": [
-      "https://7news.com.au/sport/golf/marc-leishman-makes-hot-start-to-australian-open-after-new-fitness-regime-for-my-kids-and-wife-c-23248444"
+      "https://www.thesun.co.uk/sport/41260693/mikayla-demaiter-busty-workout-outfit-worlds-sexiest-hockey/"
     ],
-    "updated_at": "2026-12-03 18:35:02"
-  },
-  {
-    "id": "3bb3acfed0ca",
-    "sumber": "gnews.io",
-    "judul": "Peluang Kedua Mantan Pemain NFL di Los Angeles Chargers",
-    "ringkasan": "Artikel ini membahas mengenai mantan running back New York Giants yang mendapatkan kesempatan kedua untuk bermain di NFL setelah menjalani sesi latihan bersama Los Angeles Chargers. Informasi ini menyoroti perkembangan karier atlet profesional di dunia sepak bola Amerika.",
-    "tips": [],
-    "kategori": "kardio",
-    "gambar": "https://heavy.com/wp-content/uploads/2026/10/arizona-cardinals-v-new-york-giants-east-rutherford-new-jersey-october-31-e1792688414571.jpg?quality=65&strip=all",
-    "link_direct": "https://heavy.com/sports/nfl/new-york-giants/ex-rb-second-chance-chargers-workout/",
-    "link_sumber": [
-      "https://heavy.com/sports/nfl/new-york-giants/ex-rb-second-chance-chargers-workout/"
-    ],
-    "updated_at": "2026-12-03 18:35:02"
-  },
-  {
-    "id": "8666ffc8a5c3",
-    "sumber": "gnews.io",
-    "judul": "Persiapan Vizag Marathon 2026",
-    "ringkasan": "Vizag Runners Society bersiap menyelenggarakan edisi terbaru Sandhya Marines Vizag Marathon 2026 untuk para atlet dan pecinta lari jarak jauh. Ajang ini didukung oleh iFinish sebagai platform pendaftaran resmi untuk memperkuat posisi Visakhapatnam sebagai destinasi lari.",
-    "tips": [
-      "Lakukan latihan lari jarak jauh secara teratur untuk persiapan maraton.",
-      "Gunakan platform pendaftaran resmi seperti iFinish untuk mendaftar ajang lari."
-    ],
-    "kategori": "kardio",
-    "gambar": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTgwOTI1OGQwLWVlZDctMTFmMS1iZjQ2LThmMTIyOWM0OWE3YS5qcGc=",
-    "link_direct": "https://www.tribuneindia.com/news/business/sandhya-marines-vizag-marathon-2026-and-ifinish-unite-to-deliver-a-seamless-race-experience/",
-    "link_sumber": [
-      "https://www.tribuneindia.com/news/business/sandhya-marines-vizag-marathon-2026-and-ifinish-unite-to-deliver-a-seamless-race-experience/"
-    ],
-    "updated_at": "2026-12-03 18:35:02"
+    "updated_at": "2026-12-04 23:37:38"
   }
 ]
