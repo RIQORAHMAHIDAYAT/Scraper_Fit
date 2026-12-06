@@ -1,37 +1,54 @@
 [
   {
-    "id": "48e240d2621c",
-    "sumber": "newsdata.io",
-    "judul": "Pentingnya Memilih Suplemen Gym dengan Bijak",
-    "ringkasan": "Artikel ini membahas pesan penting dari IAS officer Tukaram Mundhe mengenai suplemen gym. Generasi muda diingatkan agar selalu membuat pilihan yang tepat dan terinformasi terkait kebugaran dan nutrisi.",
+    "id": "73c787199998",
+    "sumber": "gnews.io",
+    "judul": "Suplemen Vitamin dan Kafein untuk Olahraga",
+    "ringkasan": "Kombinasi vitamin, mineral, dan kafein sangat baik untuk mendukung sistem kekebalan tubuh dan memberikan tambahan energi sebelum melakukan latihan.",
     "tips": [
-      "Selalu buat pilihan yang terinformasi sebelum mengonsumsi suplemen gym.",
-      "Pahami kandungan nutrisi dari suplemen yang akan digunakan untuk menjaga kesehatan."
+      "Kombinasikan vitamin dan mineral esensial untuk dukungan kekebalan tubuh.",
+      "Konsumsi suplemen berkafein sebelum latihan untuk mendapatkan tambahan energi yang menyegarkan."
     ],
     "kategori": "umum",
-    "gambar": "https://static.toiimg.com/photo/imgsize-91627,msid-136477794/136477794.jpg",
-    "link_direct": "https://timesofindia.indiatimes.com/short-videos/briefs/ias-officer-tukaram-mundhe-warns-youth-against-gym-supplements/videoshow/136477794.cms",
+    "gambar": "https://i2-prod.birminghammail.co.uk/article35010915.ece/ALTERNATES/s1200d/0_Pro-Plus-header.jpg",
+    "link_direct": "https://www.birminghammail.co.uk/whats-on/shopping/pro-plus-energy-vitamin-drink-35010764",
     "link_sumber": [
-      "https://timesofindia.indiatimes.com/short-videos/briefs/ias-officer-tukaram-mundhe-warns-youth-against-gym-supplements/videoshow/136477794.cms"
+      "https://www.birminghammail.co.uk/whats-on/shopping/pro-plus-energy-vitamin-drink-35010764"
     ],
-    "updated_at": "2026-12-05 22:55:33"
+    "updated_at": "2026-12-06 23:02:38"
   },
   {
-    "id": "188d007689a9",
+    "id": "10d6406b7c10",
     "sumber": "gnews.io",
-    "judul": "Tren Kesehatan dan Kebugaran Terbaru",
-    "ringkasan": "Artikel ini membahas tren kesehatan dan kebugaran saat ini yang berfokus pada latihan kekuatan, balapan hibrida, dan peningkatan konsumsi serat. Tren ini menunjukkan meningkatnya kesadaran masyarakat terhadap pentingnya menjaga kesehatan secara menyeluruh.",
+    "judul": "Manfaat Latihan Squat untuk Tubuh",
+    "ringkasan": "Squat adalah latihan kekuatan tubuh bagian bawah yang juga melatih otot inti. Penambahan beban dapat meningkatkan pembakaran kalori, kepadatan tulang, dan massa otot.",
     "tips": [
-      "Lakukan latihan kekuatan secara rutin untuk menjaga kebugaran tubuh.",
-      "Coba variasi latihan seperti balapan hibrida untuk meningkatkan stamina.",
-      "Tingkatkan konsumsi serat harian untuk mendukung kesehatan pencernaan."
+      "Lakukan squat sebagai latihan kekuatan tubuh bagian bawah dan otot inti.",
+      "Tambahkan beban saat melakukan squat untuk memaksimalkan pembakaran kalori.",
+      "Latihan ini membantu meningkatkan kepadatan tulang dan membangun massa otot yang lebih kuat."
     ],
     "kategori": "kekuatan",
-    "gambar": "https://www.livemint.com/lm-img/img/2026/12/05/1600x900/logo/fitness_trends_2026_india_1796464186399_53X7_1796464197835_Rowe_1d4a83e6-bfc6-4500-a258-7041cea5e48c_Z9Z3.jpg",
-    "link_direct": "https://www.livemint.com/mint-lounge/wellness/fitness-trends-india-2026-11796463516450.html",
+    "gambar": "https://c.ndtvimg.com/2026-12/gl5i6tuif_kriti_625x300_06_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+    "link_direct": "https://www.ndtv.com/health/kriti-sanon-performs-weighted-squats-on-half-balance-balls-why-you-should-try-this-routine-12424924",
     "link_sumber": [
-      "https://www.livemint.com/mint-lounge/wellness/fitness-trends-india-2026-11796463516450.html"
+      "https://www.ndtv.com/health/kriti-sanon-performs-weighted-squats-on-half-balance-balls-why-you-should-try-this-routine-12424924"
     ],
-    "updated_at": "2026-12-05 22:55:33"
+    "updated_at": "2026-12-06 23:02:38"
+  },
+  {
+    "id": "3963616a0f9e",
+    "sumber": "gnews.io",
+    "judul": "Uji Coba Latihan Perut di Rumah ala Jessica Alba",
+    "ringkasan": "Artikel ini mengulas pengalaman mencoba menu latihan otot perut rumahan yang dipopulerkan oleh Jessica Alba dan dinilai sangat efektif.",
+    "tips": [
+      "Coba variasi gerakan latihan otot perut rumahan untuk menjaga kebugaran.",
+      "Lakukan secara rutin di rumah untuk hasil yang optimal."
+    ],
+    "kategori": "umum",
+    "gambar": "https://cdn.mos.cms.futurecdn.net/SxpsfBV86auAijeCaoMVAi-2000-80.jpg",
+    "link_direct": "https://www.tomsguide.com/wellness/workouts/i-just-tried-jessica-albas-10-minute-at-home-core-workout-and-it-blasted-my-abs",
+    "link_sumber": [
+      "https://www.tomsguide.com/wellness/workouts/i-just-tried-jessica-albas-10-minute-at-home-core-workout-and-it-blasted-my-abs"
+    ],
+    "updated_at": "2026-12-06 23:02:38"
   }
 ]
