@@ -1,20 +1,49 @@
 [
   {
-    "id": "42a32e26291b",
+    "id": "2198f530a3d0",
     "sumber": "gnews.io",
-    "judul": "UREVO SpaceWalk Compact Smart Treadmill",
-    "ringkasan": "UREVO SpaceWalk Compact Smart Treadmill tersedia dengan harga $159.99 di Academy Sports & Outdoors. Treadmill ini menawarkan desain yang senyap dan hemat ruang, lengkap dengan peredam kejut serta fitur pelacakan latihan.",
+    "judul": "Penutupan Sementara Klub Olahraga ALSAA",
+    "ringkasan": "Klub olahraga dan kebugaran ALSAA di dekat Bandara Dublin terpaksa ditutup sementara karena masalah kesehatan dan keselamatan yang mendesak. Penutupan ini memerlukan perbaikan segera untuk memastikan keamanan para pengunjung.",
+    "tips": [],
+    "kategori": "umum",
+    "gambar": "https://www.rte.ie/images/00257f19-1600.jpg",
+    "link_direct": "https://www.rte.ie/news/dublin/2026/1210/1602527-alsaa-sports-club-closure/",
+    "link_sumber": [
+      "https://www.rte.ie/news/dublin/2026/1210/1602527-alsaa-sports-club-closure/"
+    ],
+    "updated_at": "2026-12-11 08:18:49"
+  },
+  {
+    "id": "dc51dfa67505",
+    "sumber": "gnews.io",
+    "judul": "Pembaruan Fitbit Air dengan Jenis Olahraga Baru",
+    "ringkasan": "Google meluncurkan pembaruan untuk Fitbit Air yang menambahkan selusin jenis latihan olahraga baru, termasuk pickleball. Pembaruan ini memberikan lebih banyak variasi bagi pengguna untuk melacak aktivitas kebugaran mereka.",
     "tips": [
-      "Gunakan treadmill ringkas untuk latihan berjalan di rumah yang hemat tempat.",
-      "Manfaatkan fitur peredam kejut untuk mengurangi dampak pada persendian.",
-      "Pantau progres latihan Anda menggunakan fitur workout tracking yang tersedia."
+      "Gunakan perangkat pelacak kebugaran untuk memantau berbagai jenis latihan baru yang didukung.",
+      "Coba variasi olahraga baru seperti pickleball untuk meningkatkan kebugaran tubuh."
     ],
     "kategori": "umum",
-    "gambar": "https://www.pennlive.com/resizer/v2/5FW4VFO46VDX3MPDKMYJ6IIWPY.png?auth=5d97a82a8fc4997673c7b7c2663483ca2cb394b472274eaa4507158ae2513472&width=1280&smart=true",
-    "link_direct": "https://www.pennlive.com/shopping-deals/2026/12/dont-have-room-for-a-bulky-treadmill-this-compact-option-is-20-off-at-academy-sports-outdoors.html",
+    "gambar": "https://9to5google.com/wp-content/uploads/sites/4/2026/06/Fitbit-Air-in-Fog-1.jpg?quality=82&strip=all&resize=1200,628",
+    "link_direct": "https://9to5google.com/2026/12/10/fitbit-air-december-2026-update-workouts-pickleball/",
     "link_sumber": [
-      "https://www.pennlive.com/shopping-deals/2026/12/dont-have-room-for-a-bulky-treadmill-this-compact-option-is-20-off-at-academy-sports-outdoors.html"
+      "https://9to5google.com/2026/12/10/fitbit-air-december-2026-update-workouts-pickleball/"
     ],
-    "updated_at": "2026-12-10 06:30:58"
+    "updated_at": "2026-12-11 08:18:49"
+  },
+  {
+    "id": "2de57c91b51c",
+    "sumber": "gnews.io",
+    "judul": "Persaingan Perangkat Kebugaran Wearable",
+    "ringkasan": "Meskipun Whoop menarik banyak perhatian dengan perangkat kebugaran tanpa layar tahun ini, merek lain justru mencatatkan penjualan unit terbanyak secara keseluruhan di pasar wearable.",
+    "tips": [
+      "Pilih perangkat kebugaran yang sesuai dengan kebutuhan dan preferensi latihan Anda."
+    ],
+    "kategori": "umum",
+    "gambar": "https://www.slashgear.com/img/gallery/not-whoop-this-was-the-top-selling-screenless-fitness-tracker-in-q3-2026-per-omdia/l-intro-1796820930.jpg",
+    "link_direct": "https://www.slashgear.com/2340568/top-selling-screenless-fitness-tracker-q3-2026-not-whoop/",
+    "link_sumber": [
+      "https://www.slashgear.com/2340568/top-selling-screenless-fitness-tracker-q3-2026-not-whoop/"
+    ],
+    "updated_at": "2026-12-11 08:18:49"
   }
 ]
