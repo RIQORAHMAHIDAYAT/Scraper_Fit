@@ -1,88 +1,57 @@
 [
   {
-    "id": "83bcc9fceb9c",
-    "sumber": "newsdata.io",
-    "judul": "Batasi Konsumsi Minyak Goreng untuk Kesehatan",
-    "ringkasan": "Penggunaan minyak masak yang berlebihan pada makanan sehari-hari dapat meningkatkan asupan kalori dan berdampak buruk pada kesehatan jangka panjang. ICMR-NIN merekomendasikan konsumsi lemak tampak sebanyak 20-50 gram per orang setiap harinya.",
+    "id": "884205deeaae",
+    "sumber": "gnews.io",
+    "judul": "Menjaga Konsistensi dan Rutinitas Olahraga yang Berkelanjutan",
+    "ringkasan": "Motivasi berolahraga dapat berfluktuasi karena stres, kelelahan, dan kesibukan sehari-hari sehingga penting untuk membangun rutinitas yang berkelanjutan. Ahli menyarankan untuk melakukan latihan yang lebih pendek, jalan kaki, atau peregangan pada hari-hari sulit serta menjaga nutrisi dan istirahat yang cukup.",
     "tips": [
-      "Batasi penggunaan minyak goreng dalam masakan sehari-hari untuk mengontrol kalori.",
-      "Gunakan lemak tampak sebanyak 20 hingga 50 gram per orang setiap hari.",
-      "Sesuaikan konsumsi lemak harian dengan kebutuhan kalori dan tingkat aktivitas fisik."
+      "Bangun rutinitas latihan yang berkelanjutan daripada hanya mengandalkan motivasi.",
+      "Lakukan latihan yang lebih singkat, berjalan kaki, atau peregangan pada hari yang sulit.",
+      "Kombinasikan latihan kekuatan dan kardiovaskular untuk mendukung massa otot dan kesehatan tulang.",
+      "Pastikan asupan nutrisi seimbang, protein yang cukup, hidrasi, serta tidur 7 hingga 9 jam."
     ],
-    "kategori": "umum",
-    "gambar": "https://static.asianetnews.com/images/w-1280,h-720,format-jpg,imgid-01kfj7g0vtt6p9h9t0c4ptmatn,imgname-3-1769064629114.jpg",
-    "link_direct": "https://newsable.asianetnews.com/gallery/lifestyle/how-much-cooking-oil-is-healthy-icmr-nin-guidelines-on-how-much-oil-should-you-add-to-dal-and-vegetables-every-day-tra9d0a",
+    "kategori": "nutrisi",
+    "gambar": "https://images.indianexpress.com/2026/11/shweta-tiwari_600_insta_.jpg",
+    "link_direct": "https://indianexpress.com/article/lifestyle/fitness/shweta-tiwari-workout-struggles-motivation-tip-expert-10978065/",
     "link_sumber": [
-      "https://newsable.asianetnews.com/gallery/lifestyle/how-much-cooking-oil-is-healthy-icmr-nin-guidelines-on-how-much-oil-should-you-add-to-dal-and-vegetables-every-day-tra9d0a"
+      "https://indianexpress.com/article/lifestyle/fitness/shweta-tiwari-workout-struggles-motivation-tip-expert-10978065/"
     ],
-    "updated_at": "2026-12-14 06:52:34"
+    "updated_at": "2026-12-15 13:06:36"
   },
   {
-    "id": "b227cc9835a0",
+    "id": "10415342c58d",
     "sumber": "gnews.io",
-    "judul": "Perkembangan Penggunaan Perangkat Pelacak Kebugaran Tanpa Layar",
-    "ringkasan": "Perangkat pelacak kebugaran tanpa layar seperti smart ring dan fitness band mulai mendapatkan popularitas. Teknologi ini membantu pengguna memantau kesehatan mereka secara praktis.",
+    "judul": "Pengaruh Olahraga Terhadap Mikrobioma Usus",
+    "ringkasan": "Olahraga dapat mengubah mikrobioma usus, meskipun faktor diet dan perbedaan individu turut memengaruhi hasil akhirnya. Penelitian menunjukkan bahwa latihan berat yang berkepanjangan dapat mengganggu sementara fungsi penghalang usus.",
     "tips": [
-      "Gunakan fitness band untuk memantau aktivitas harian.",
-      "Pertimbangkan smart ring untuk pelacakan kesehatan yang lebih ringkas."
+      "Perhatikan asupan makanan karena diet memengaruhi perubahan mikrobioma usus saat berolahraga.",
+      "Waspadai dampak latihan berat berkepanjangan terhadap kesehatan pencernaan.",
+      "Fokus pada pemulihan tubuh yang optimal setelah melakukan sesi latihan yang intens."
     ],
-    "kategori": "umum",
-    "gambar": "https://static.toiimg.com/thumb/msid-136707282,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-    "link_direct": "https://timesofindia.indiatimes.com/technology/reviews/ubon-sw-211-maxfit-review-no-screen-no-subscription-and-long-battery/articleshow/136707040.cms",
+    "kategori": "nutrisi",
+    "gambar": "https://www.news-medical.net/images/news/ImageForNews_854251_17972908313496885.jpg",
+    "link_direct": "https://www.news-medical.net/news/20261214/Do-athletes-really-have-healthier-gut-bacteria-than-the-rest-of-us.aspx",
     "link_sumber": [
-      "https://timesofindia.indiatimes.com/technology/reviews/ubon-sw-211-maxfit-review-no-screen-no-subscription-and-long-battery/articleshow/136707040.cms"
+      "https://www.news-medical.net/news/20261214/Do-athletes-really-have-healthier-gut-bacteria-than-the-rest-of-us.aspx"
     ],
-    "updated_at": "2026-12-14 06:52:34"
+    "updated_at": "2026-12-15 13:06:36"
   },
   {
-    "id": "ef98ce40b622",
+    "id": "c531bb4200e1",
     "sumber": "gnews.io",
-    "judul": "Jammu Marathon Kedua untuk Promosi Kebugaran Fisik",
-    "ringkasan": "Lebih dari 6.000 orang berpartisipasi dalam Jammu Marathon kedua yang diselenggarakan oleh BSF. Acara ini bertujuan untuk mempromosikan kebugaran fisik, ketahanan mental, dan keterlibatan pemuda.",
+    "judul": "Rutinitas Latihan Sirkuit Pemula",
+    "ringkasan": "Liburan di rumah dapat dimanfaatkan untuk tetap aktif dengan mencoba rutinitas latihan sirkuit berat badan yang ramah pemula. Gerakan seperti mountain climbers dapat menjadi pilihan yang bagus untuk latihan di rumah.",
     "tips": [
-      "Ikuti ajang maraton untuk meningkatkan ketahanan mental dan fisik.",
-      "Lakukan latihan rutin guna mempersiapkan diri mengikuti lomba lari jarak jauh."
+      "Manfaatkan waktu liburan di rumah untuk tetap aktif bergerak.",
+      "Coba rutinitas latihan sirkuit menggunakan berat badan sendiri yang ramah untuk pemula.",
+      "Lakukan gerakan seperti mountain climbers untuk meningkatkan kebugaran di rumah."
     ],
     "kategori": "umum",
-    "gambar": "https://staticprintenglish.theprint.in/wp-content/uploads/2023/06/theprint_default_image_new.jpg",
-    "link_direct": "https://theprint.in/india/bsfs-jammu-marathon-draws-over-6000-participants/3125622/",
+    "gambar": "https://lifehacker.com/imagery/articles/01KD5Z831X4F6E6HQPQA9K2K7Y/hero-image.fill.size_1200x675.jpg",
+    "link_direct": "https://lifehacker.com/health/quick-circuit-workout-to-do-when-you-need-a-break-from-holiday-family-gatherings",
     "link_sumber": [
-      "https://theprint.in/india/bsfs-jammu-marathon-draws-over-6000-participants/3125622/"
+      "https://lifehacker.com/health/quick-circuit-workout-to-do-when-you-need-a-break-from-holiday-family-gatherings"
     ],
-    "updated_at": "2026-12-14 06:52:34"
-  },
-  {
-    "id": "7524aec2f3f3",
-    "sumber": "gnews.io",
-    "judul": "Kembalinya Pemain Juventus Kenan Yildiz Pasca Pemulihan Kebugaran",
-    "ringkasan": "Pemain Juventus Kenan Yildiz telah pulih dari cedera dan siap kembali merumput setelah mendapatkan kebugaran penuh. Kehadirannya sangat dinantikan dalam laga kandang melawan Monza.",
-    "tips": [
-      "Lakukan pemulihan secara maksimal setelah mengalami cedera olahraga.",
-      "Pastikan kondisi fisik benar-benar prima sebelum kembali beraktivitas berat."
-    ],
-    "kategori": "umum",
-    "gambar": "https://us-west-2-gw-2.yardbarker.com/images/yb_white_on_black_medium.jpg",
-    "link_direct": "https://www.yardbarker.com/soccer/articles/report_juventus_receive_major_fitness_boost_ahead_of_monza_clash/s1_17290_44705963",
-    "link_sumber": [
-      "https://www.yardbarker.com/soccer/articles/report_juventus_receive_major_fitness_boost_ahead_of_monza_clash/s1_17290_44705963"
-    ],
-    "updated_at": "2026-12-14 06:52:34"
-  },
-  {
-    "id": "ab9780cf5046",
-    "sumber": "gnews.io",
-    "judul": "Ide Hadiah Pengalaman Unik Termasuk Kelas Kebugaran",
-    "ringkasan": "Tinggalkan hadiah tradisional dan beralihlah ke pengalaman unik seperti kelas kebugaran dan liburan petualangan. Pilihan ini sangat cocok untuk mendukung gaya hidup aktif dan sehat.",
-    "tips": [
-      "Berikan voucher kelas kebugaran sebagai hadiah yang bermanfaat bagi kesehatan.",
-      "Pilih aktivitas fisik yang menyenangkan sebagai bentuk apresiasi."
-    ],
-    "kategori": "umum",
-    "gambar": "https://www.fayobserver.com/gcdn/authoring/authoring-images/2026/11/20/USAT/92882934007-resort-pass-for-holiday-gift-ideas.png?crop=1079,607,x0,y236&width=1079&height=607&format=pjpg&auto=webp",
-    "link_direct": "https://www.fayobserver.com/story/shopping/gifts/2026/12/13/experience-gifts-for-travelers/93178728007/",
-    "link_sumber": [
-      "https://www.fayobserver.com/story/shopping/gifts/2026/12/13/experience-gifts-for-travelers/93178728007/"
-    ],
-    "updated_at": "2026-12-14 06:52:34"
+    "updated_at": "2026-12-15 13:06:36"
   }
 ]
