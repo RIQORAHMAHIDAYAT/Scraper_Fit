@@ -1,57 +1,37 @@
 [
   {
-    "id": "884205deeaae",
+    "id": "0abdb1ea2a07",
     "sumber": "gnews.io",
-    "judul": "Menjaga Konsistensi dan Rutinitas Olahraga yang Berkelanjutan",
-    "ringkasan": "Motivasi berolahraga dapat berfluktuasi karena stres, kelelahan, dan kesibukan sehari-hari sehingga penting untuk membangun rutinitas yang berkelanjutan. Ahli menyarankan untuk melakukan latihan yang lebih pendek, jalan kaki, atau peregangan pada hari-hari sulit serta menjaga nutrisi dan istirahat yang cukup.",
+    "judul": "Perbandingan Latihan Kekuatan",
+    "ringkasan": "Artikel ini membahas perbandingan latihan kekuatan masa lalu antara atlet profesional seperti James Harrison dan Peyton Manning.",
     "tips": [
-      "Bangun rutinitas latihan yang berkelanjutan daripada hanya mengandalkan motivasi.",
-      "Lakukan latihan yang lebih singkat, berjalan kaki, atau peregangan pada hari yang sulit.",
-      "Kombinasikan latihan kekuatan dan kardiovaskular untuk mendukung massa otot dan kesehatan tulang.",
-      "Pastikan asupan nutrisi seimbang, protein yang cukup, hidrasi, serta tidur 7 hingga 9 jam."
+      "Pelajari teknik latihan kekuatan dari atlet berpengalaman untuk variasi rutinitas.",
+      "Evaluasi kembali rutinitas latihan masa kecil atau awal untuk melihat perkembangan."
     ],
-    "kategori": "nutrisi",
-    "gambar": "https://images.indianexpress.com/2026/11/shweta-tiwari_600_insta_.jpg",
-    "link_direct": "https://indianexpress.com/article/lifestyle/fitness/shweta-tiwari-workout-struggles-motivation-tip-expert-10978065/",
+    "kategori": "kekuatan",
+    "gambar": "https://image-cdn.essentiallysports.com/wp-content/uploads/imago1017926758.jpg-scaled.jpeg",
+    "link_direct": "https://www.essentiallysports.com/nfl-legends-news-you-aint-aged-bad-james-harrison-takes-dig-at-peyton-manning-over-viral-gym-video-clip/",
     "link_sumber": [
-      "https://indianexpress.com/article/lifestyle/fitness/shweta-tiwari-workout-struggles-motivation-tip-expert-10978065/"
+      "https://www.essentiallysports.com/nfl-legends-news-you-aint-aged-bad-james-harrison-takes-dig-at-peyton-manning-over-viral-gym-video-clip/"
     ],
-    "updated_at": "2026-12-15 13:06:36"
+    "updated_at": "2026-12-16 07:52:12"
   },
   {
-    "id": "10415342c58d",
+    "id": "9f7a1a05f221",
     "sumber": "gnews.io",
-    "judul": "Pengaruh Olahraga Terhadap Mikrobioma Usus",
-    "ringkasan": "Olahraga dapat mengubah mikrobioma usus, meskipun faktor diet dan perbedaan individu turut memengaruhi hasil akhirnya. Penelitian menunjukkan bahwa latihan berat yang berkepanjangan dapat mengganggu sementara fungsi penghalang usus.",
+    "judul": "Manfaat Smartwatch untuk Memantau Aktivitas Fisik",
+    "ringkasan": "Penggunaan smartwatch dapat membantu memotivasi pengguna dengan memberikan pengingat mengenai jarak jalan kaki, konsistensi latihan, dan perubahan tingkat aktivitas fisik dari waktu ke waktu.",
     "tips": [
-      "Perhatikan asupan makanan karena diet memengaruhi perubahan mikrobioma usus saat berolahraga.",
-      "Waspadai dampak latihan berat berkepanjangan terhadap kesehatan pencernaan.",
-      "Fokus pada pemulihan tubuh yang optimal setelah melakukan sesi latihan yang intens."
-    ],
-    "kategori": "nutrisi",
-    "gambar": "https://www.news-medical.net/images/news/ImageForNews_854251_17972908313496885.jpg",
-    "link_direct": "https://www.news-medical.net/news/20261214/Do-athletes-really-have-healthier-gut-bacteria-than-the-rest-of-us.aspx",
-    "link_sumber": [
-      "https://www.news-medical.net/news/20261214/Do-athletes-really-have-healthier-gut-bacteria-than-the-rest-of-us.aspx"
-    ],
-    "updated_at": "2026-12-15 13:06:36"
-  },
-  {
-    "id": "c531bb4200e1",
-    "sumber": "gnews.io",
-    "judul": "Rutinitas Latihan Sirkuit Pemula",
-    "ringkasan": "Liburan di rumah dapat dimanfaatkan untuk tetap aktif dengan mencoba rutinitas latihan sirkuit berat badan yang ramah pemula. Gerakan seperti mountain climbers dapat menjadi pilihan yang bagus untuk latihan di rumah.",
-    "tips": [
-      "Manfaatkan waktu liburan di rumah untuk tetap aktif bergerak.",
-      "Coba rutinitas latihan sirkuit menggunakan berat badan sendiri yang ramah untuk pemula.",
-      "Lakukan gerakan seperti mountain climbers untuk meningkatkan kebugaran di rumah."
+      "Gunakan smartwatch untuk memantau jarak jalan kaki harian Anda.",
+      "Periksa konsistensi latihan secara berkala melalui data perangkat.",
+      "Gunakan pengingat aktivitas untuk menjaga kebugaran tubuh."
     ],
     "kategori": "umum",
-    "gambar": "https://lifehacker.com/imagery/articles/01KD5Z831X4F6E6HQPQA9K2K7Y/hero-image.fill.size_1200x675.jpg",
-    "link_direct": "https://lifehacker.com/health/quick-circuit-workout-to-do-when-you-need-a-break-from-holiday-family-gatherings",
+    "gambar": "https://augustafreepress.com/wp-content/uploads/2026/12/smart-watch-fitness-tracker-health.jpg",
+    "link_direct": "https://augustafreepress.com/commercial/what-your-fitness-tracker-can-reveal-about-a-personal-injury-claim/",
     "link_sumber": [
-      "https://lifehacker.com/health/quick-circuit-workout-to-do-when-you-need-a-break-from-holiday-family-gatherings"
+      "https://augustafreepress.com/commercial/what-your-fitness-tracker-can-reveal-about-a-personal-injury-claim/"
     ],
-    "updated_at": "2026-12-15 13:06:36"
+    "updated_at": "2026-12-16 07:52:12"
   }
 ]
