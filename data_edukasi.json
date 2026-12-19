@@ -1,81 +1,37 @@
 [
   {
-    "id": "d03bd6b7cd94",
-    "sumber": "gnews.io",
-    "judul": "Bodyweight Workout vs Weights Workout",
-    "ringkasan": "Artikel ini membahas perbandingan antara latihan beban tubuh dan latihan menggunakan beban tambahan. Seorang pelatih kekuatan membagikan pandangannya mengenai tingkat kesulitan dari kedua jenis latihan tersebut.",
+    "id": "3d4915f77c41",
+    "sumber": "newsdata.io",
+    "judul": "Uji Kebugaran Kapten Tim Kriket Australia",
+    "ringkasan": "Kapten kriket Australia Pat Cummins melakukan latihan lari singkat untuk menguji tingkat kebugarannya demi kembali bertanding di Test Melbourne. Uji kebugaran bertahap ini penting untuk memastikan kesiapan fisik sebelum kembali ke pertandingan kompetitif.",
     "tips": [
-      "Pertimbangkan tujuan kebugaran Anda sebelum memilih jenis latihan beban.",
-      "Konsultasikan dengan pelatih kekuatan untuk menentukan intensitas yang tepat."
-    ],
-    "kategori": "kekuatan",
-    "gambar": "https://cdn.mos.cms.futurecdn.net/igejrBGKxiA6AQs9kS4Tn4-2000-80.jpg",
-    "link_direct": "https://www.tomsguide.com/wellness/fitness/calisthenics-vs-weights-why-pull-ups-and-planches-can-be-harder-than-lifting-a-barbell",
-    "link_sumber": [
-      "https://www.tomsguide.com/wellness/fitness/calisthenics-vs-weights-why-pull-ups-and-planches-can-be-harder-than-lifting-a-barbell"
-    ],
-    "updated_at": "2026-12-18 20:55:01"
-  },
-  {
-    "id": "5bb013395d13",
-    "sumber": "gnews.io",
-    "judul": "Manfaat Resistance Balls untuk Latihan Inti",
-    "ringkasan": "Bola resistensi merupakan alat yang serbaguna untuk meningkatkan efektivitas rutinitas latihan otot inti tubuh. Penggunaannya dapat membantu memperkuat otot perut dan stabilitas tubuh secara keseluruhan.",
-    "tips": [
-      "Gunakan resistance balls untuk variasi gerakan otot inti.",
-      "Pastikan memilih ukuran bola yang sesuai dengan tinggi badan Anda."
+      "Lakukan tes kebugaran bertahap sebelum kembali berolahraga berat setelah cedera.",
+      "Konsultasikan kondisi fisik dengan tim medis atau pelatih."
     ],
     "kategori": "umum",
-    "gambar": "https://i.cdn.newsbytesapp.com/images/l27120261218131146.jpeg",
-    "link_direct": "https://www.newsbytesapp.com/news/lifestyle/strengthen-your-core-with-resistance-balls-7-exercises/story",
+    "gambar": "https://images.daznservices.com/di/library/foxtel_news/b0/70/pat-cummins_7pd81g0hxe7n1muyrh2xh98g3.jpg?t=-1899678862",
+    "link_direct": "https://www.foxsports.com.au/en-AU/news/cricket/cricket-australia-vs-new-zealand-pat-cummins-injury-update-for-boxing-day-test/n33nm2gzu2bv1ncd49086jjwi",
     "link_sumber": [
-      "https://www.newsbytesapp.com/news/lifestyle/strengthen-your-core-with-resistance-balls-7-exercises/story"
+      "https://www.foxsports.com.au/en-AU/news/cricket/cricket-australia-vs-new-zealand-pat-cummins-injury-update-for-boxing-day-test/n33nm2gzu2bv1ncd49086jjwi"
     ],
-    "updated_at": "2026-12-18 20:55:01"
+    "updated_at": "2026-12-19 20:01:58"
   },
   {
-    "id": "1a33e0856437",
+    "id": "2ebb8301a033",
     "sumber": "gnews.io",
-    "judul": "Rutinitas Kebugaran Brad Pitt",
-    "ringkasan": "Brad Pitt menjaga kebugaran tubuhnya melalui kombinasi latihan kekuatan yang konsisten dan kardio. Ia juga selalu menyesuaikan rutinitas olahraganya dengan tuntutan peran film yang beragam.",
+    "judul": "Manfaat Olahraga Tradisional Gatka",
+    "ringkasan": "Seni bela diri tradisional India Gatka berperan penting dalam mempromosikan kebugaran fisik, disiplin, dan rasa percaya diri di kalangan generasi muda.",
     "tips": [
-      "Kombinasikan latihan kekuatan dan kardio secara konsisten.",
-      "Sesuaikan porsi latihan fisik dengan kebutuhan dan aktivitas harian Anda."
+      "Gunakan seni bela diri tradisional untuk meningkatkan kebugaran fisik.",
+      "Latih kedisiplinan diri melalui olahraga bela diri.",
+      "Bangun rasa percaya diri melalui aktivitas fisik yang konsisten."
     ],
-    "kategori": "kardio",
-    "gambar": "https://c.ndtvimg.com/2026-12/siiqhhdby_brad-pitt-turns-63_625x300_18_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
-    "link_direct": "https://www.ndtv.com/health/brad-pitt-turns-63-from-fight-club-to-f1-how-he-keeps-himself-fit-12481773",
-    "link_sumber": [
-      "https://www.ndtv.com/health/brad-pitt-turns-63-from-fight-club-to-f1-how-he-keeps-himself-fit-12481773"
-    ],
-    "updated_at": "2026-12-18 20:55:01"
-  },
-  {
-    "id": "5d371ab0bf50",
-    "sumber": "gnews.io",
-    "judul": "Kolaborasi Kearsipan Kebugaran",
-    "ringkasan": "",
-    "tips": [],
     "kategori": "umum",
-    "gambar": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTRlYjhkNDgwLWZhYjAtMTFmMS04MjUyLTExN2QzZTZmNDUwOC5qcGc=",
-    "link_direct": "https://www.tribuneindia.com/news/business/country-club-hospitality-holidays-ltd-new-year-gift-to-members-strategic-association-with-cult-fit-brings-fitness-closer-to-home/",
+    "gambar": "https://www.deccanchronicle.com/h-upload/2026/12/19/2128684-ponnam.jpg",
+    "link_direct": "https://www.deccanchronicle.com/southern-states/telangana/ministers-inaugurate-gatka-events-at-khelo-india-games-in-hyderabad-2015459",
     "link_sumber": [
-      "https://www.tribuneindia.com/news/business/country-club-hospitality-holidays-ltd-new-year-gift-to-members-strategic-association-with-cult-fit-brings-fitness-closer-to-home/"
+      "https://www.deccanchronicle.com/southern-states/telangana/ministers-inaugurate-gatka-events-at-khelo-india-games-in-hyderabad-2015459"
     ],
-    "updated_at": "2026-12-18 20:55:01"
-  },
-  {
-    "id": "e9e995d84daa",
-    "sumber": "gnews.io",
-    "judul": "Country Club Partners With Cult Fit to Expand Fitness Access",
-    "ringkasan": "",
-    "tips": [],
-    "kategori": "umum",
-    "gambar": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/ANI-20261218065507_202612.jpg",
-    "link_direct": "https://www.lokmattimes.com/business/country-club-partners-with-cultfit-to-expand-fitness-access-for-members-under-vision-2030-a001-w01/",
-    "link_sumber": [
-      "https://www.lokmattimes.com/business/country-club-partners-with-cultfit-to-expand-fitness-access-for-members-under-vision-2030-a001-w01/"
-    ],
-    "updated_at": "2026-12-18 20:55:01"
+    "updated_at": "2026-12-19 20:01:58"
   }
 ]
