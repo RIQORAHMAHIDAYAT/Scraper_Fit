@@ -1,123 +1,74 @@
 [
   {
-    "id": "a5948c4a9333",
-    "sumber": "newsdata.io",
-    "judul": "Partisipasi Kelas Kebugaran dan Olahraga",
-    "ringkasan": "Artikel ini membahas partisipasi peserta dalam berbagai uji coba olahraga serta kelas kebugaran di studio dan kolam renang. Kegiatan ini mencakup beragam aktivitas fisik untuk menjaga kebugaran tubuh.",
-    "tips": [
-      "Ikuti uji coba berbagai cabang olahraga untuk menemukan yang paling disukai.",
-      "Coba variasi kelas kebugaran di studio untuk melatih kekuatan dan fleksibilitas.",
-      "Manfaatkan kelas berbasis kolam renang untuk latihan kardio yang ramah sendi."
-    ],
-    "kategori": "umum",
-    "gambar": null,
-    "link_direct": "https://www.straitstimes.com/sport/5000-people-flock-to-activesg-year-end-fiesta-in-search-of-ways-to-keep-fit-in-2027",
-    "link_sumber": [
-      "https://www.straitstimes.com/sport/5000-people-flock-to-activesg-year-end-fiesta-in-search-of-ways-to-keep-fit-in-2027"
-    ],
-    "updated_at": "2026-12-27 21:13:08"
-  },
-  {
-    "id": "55c33a2c4c0c",
+    "id": "7b54a9597ab6",
     "sumber": "gnews.io",
-    "judul": "Transformasi Kebugaran Rohit Sharma",
-    "ringkasan": "Penjelasan mengenai peran penting diet, latihan kekuatan, waktu tidur, dan pemulihan dalam transformasi kebugaran atlet Rohit Sharma. Kombinasi faktor-faktor ini sangat esensial untuk mencapai performa fisik yang optimal.",
+    "judul": "Manfaat Strength Training dan Martial Arts untuk Wanita",
+    "ringkasan": "Artikel ini menyoroti pentingnya wanita menjelajahi latihan kekuatan, seni bela diri, dan rutinitas kebugaran yang seimbang. Pendekatan ini membantu meningkatkan kebugaran fisik secara menyeluruh.",
     "tips": [
-      "Terapkan pola makan yang sehat dan seimbang.",
-      "Lakukan latihan kekuatan secara rutin untuk membangun massa otot.",
-      "Pastikan waktu tidur dan pemulihan tercukupi setiap hari."
-    ],
-    "kategori": "nutrisi",
-    "gambar": "https://static.india.com/wp-content/uploads/2026/12/Rohit-Sharma-and-Abhishek-Nayar.jpg",
-    "link_direct": "https://www.india.com/sports/cricket/rohit-sharma-fitness-transformation-sheldon-jackson-reveals-abhishek-nayars-role-in-indian-stars-new-look-8557156/",
-    "link_sumber": [
-      "https://www.india.com/sports/cricket/rohit-sharma-fitness-transformation-sheldon-jackson-reveals-abhishek-nayars-role-in-indian-stars-new-look-8557156/"
-    ],
-    "updated_at": "2026-12-27 21:13:08"
-  },
-  {
-    "id": "ecabe92ed025",
-    "sumber": "gnews.io",
-    "judul": "Kebiasaan Makan dan Nutrisi PV Sindhu",
-    "ringkasan": "Bintang bulu tangkis India PV Sindhu membagikan kebiasaan makannya yang disesuaikan dengan rutinitas kebugaran. Ia memulai hari dengan makanan ringan dan menyegarkan seperti smoothie untuk sarapan.",
-    "tips": [
-      "Mulailah hari dengan menu sarapan yang ringan dan menyegarkan.",
-      "Strukturkan pola makan Anda agar selaras dengan rutinitas latihan fisik."
-    ],
-    "kategori": "umum",
-    "gambar": "https://media.assettype.com/freepressjournal/2026-12-27/hwc4tnwq/PV-Sindhu-Diet.jpg",
-    "link_direct": "https://www.freepressjournal.in/lifestyle/pv-sindhus-fitness-diet-heres-what-the-badminton-champion-eats-from-breakfast-to-dinner",
-    "link_sumber": [
-      "https://www.freepressjournal.in/lifestyle/pv-sindhus-fitness-diet-heres-what-the-badminton-champion-eats-from-breakfast-to-dinner"
-    ],
-    "updated_at": "2026-12-27 21:13:08"
-  },
-  {
-    "id": "3367175236d8",
-    "sumber": "gnews.io",
-    "judul": "Keseimbangan Nutrisi dan Latihan Fisik",
-    "ringkasan": "Cara menyeimbangkan antara makanan kesukaan dengan latihan kardio, latihan kekuatan, dan berbagai bentuk olahraga lainnya. Pendekatan ini membantu menjaga kesehatan tubuh tanpa harus terlalu membatasi diri.",
-    "tips": [
-      "Kombinasikan latihan kardio dan latihan kekuatan untuk hasil maksimal.",
-      "Imbangi makanan kesukaan dengan porsi olahraga yang cukup."
-    ],
-    "kategori": "kardio",
-    "gambar": "https://c.ndtvimg.com/2025-12/2ir0pmb4_salman-khan_625x300_11_December_25.jpg?im=FaceCrop,algorithm=dnn,width=1600,height=900",
-    "link_direct": "https://www.ndtv.com/lifestyle/salman-khan-61-today-says-he-doesnt-follow-strict-diets-relies-on-workouts-to-stay-fit-12517165",
-    "link_sumber": [
-      "https://www.ndtv.com/lifestyle/salman-khan-61-today-says-he-doesnt-follow-strict-diets-relies-on-workouts-to-stay-fit-12517165"
-    ],
-    "updated_at": "2026-12-27 21:13:08"
-  },
-  {
-    "id": "8e0f60856901",
-    "sumber": "gnews.io",
-    "judul": "Pemulihan Cedera Punggung Atlet",
-    "ringkasan": "Pentingnya proses pemulihan dan tingkat kebugaran bertanding bagi atlet yang mengalami cedera punggung. Pemulihan yang tepat sangat menentukan kesiapan atlet untuk kembali bertanding di lapangan.",
-    "tips": [
-      "Fokus pada pemulihan total sebelum kembali berolahraga berat setelah cedera.",
-      "Konsultasikan kondisi kebugaran dengan tenaga medis secara berkala."
-    ],
-    "kategori": "pemulihan",
-    "gambar": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/tamil-nadu-captain-sai-sudharsan-in-this-frame-x-264547112-16x9.jpg?VersionId=.F75KPfXM69mbI49TxY4eOrUCR1JfYfS",
-    "link_direct": "https://www.indiatoday.in/sports/cricket/story/sai-sudharsan-injury-tamil-nadu-vijay-hazare-trophy-league-games-3069386-2026-12-27",
-    "link_sumber": [
-      "https://www.indiatoday.in/sports/cricket/story/sai-sudharsan-injury-tamil-nadu-vijay-hazare-trophy-league-games-3069386-2026-12-27"
-    ],
-    "updated_at": "2026-12-27 21:13:08"
-  },
-  {
-    "id": "c75709fbad78",
-    "sumber": "gnews.io",
-    "judul": "Latihan Otot Glutes dan Core Kriti Sanon",
-    "ringkasan": "Pelatih Karan Sawhney membagikan menu latihan otot glutes dan core untuk aktris Kriti Sanon. Berbagai gerakan seperti Bulgarian split squats dan knee tucks dijelaskan beserta manfaatnya untuk tubuh.",
-    "tips": [
-      "Lakukan Bulgarian split squats untuk memperkuat otot kaki dan glutes.",
-      "Gunakan latihan knee tucks untuk melatih kekuatan otot inti tubuh."
+      "Cobakan latihan kekuatan dalam rutinitas kebugaran mingguan.",
+      "Masukkan latihan seni bela diri untuk variasi dan pertahanan diri.",
+      "Jaga keseimbangan rutinitas kebugaran untuk hasil yang optimal."
     ],
     "kategori": "kekuatan",
-    "gambar": "https://images.news18.com/ibnlive/uploads/2026/09/Kriti-Sanon-2026-09-9acc1de9b668ab056fb7ef28a4ea555d-1200x675.jpg",
-    "link_direct": "https://www.news18.com/lifestyle/health-and-fitness/glutes-grit-and-a-whole-lot-of-core-work-kriti-sanons-workout-has-us-sweating-10484781.html",
+    "gambar": "https://static.india.com/wp-content/uploads/2026/12/Suhana-Khans-action-scenes-in-King.jpeg",
+    "link_direct": "https://www.india.com/lifestyle/suhana-khans-action-training-for-king-why-strength-training-matters-for-women-8557437/",
     "link_sumber": [
-      "https://www.news18.com/lifestyle/health-and-fitness/glutes-grit-and-a-whole-lot-of-core-work-kriti-sanons-workout-has-us-sweating-10484781.html"
+      "https://www.india.com/lifestyle/suhana-khans-action-training-for-king-why-strength-training-matters-for-women-8557437/"
     ],
-    "updated_at": "2026-12-27 21:13:08"
+    "updated_at": "2026-12-29 00:51:44"
   },
   {
-    "id": "560fa02b6361",
+    "id": "f69cc2eec6a3",
     "sumber": "gnews.io",
-    "judul": "Pilihan Exercise Bike untuk Olahraga Rumah",
-    "ringkasan": "Rekomendasi lima sepeda latihan dengan resistensi yang dapat disesuaikan untuk memulai rutinitas kebugaran di rumah tanpa memerlukan gym khusus. Alat ini sangat praktis untuk latihan bersepeda indoor.",
+    "judul": "Pendekatan Olahraga Nutrisi dan Istirahat untuk Wanita Paruh Baya",
+    "ringkasan": "Namrata Purohit membahas pentingnya wanita untuk memikirkan kembali pendekatan terhadap olahraga, nutrisi, dan istirahat seiring bertambahnya usia. Penyesuaian ini penting untuk menjaga kesehatan jangka panjang.",
     "tips": [
-      "Pilih sepeda latihan dengan tingkat resistensi yang dapat diatur.",
-      "Mulailah rutinitas bersepeda di rumah untuk menjaga kebugaran jantung."
+      "Sesuaikan jenis olahraga seiring bertambahnya usia.",
+      "Perhatikan asupan nutrisi yang tepat setiap hari.",
+      "Pastikan waktu istirahat dan pemulihan tubuh terpenuhi."
     ],
     "kategori": "umum",
-    "gambar": "https://images.news18.com/ibnlive/uploads/2026/12/image-2026-12-8bdde5610e5a44ce3be9033faa8b3114-1200x675.jpg",
-    "link_direct": "https://www.news18.com/tech/new-year-fitness-plan-but-no-space-for-a-gym-exercise-bikes-for-small-rooms-under-rs-15000-m-amz-ws-e-10484780.html",
+    "gambar": "https://c.ndtvimg.com/2026-12/jdb6gi6x0_namrata-purohit_625x300_28_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1600,height=900",
+    "link_direct": "https://www.ndtv.com/lifestyle/our-hormones-are-changing-namrata-purohit-on-why-women-need-to-change-their-fitness-routine-after-40-12521209",
     "link_sumber": [
-      "https://www.news18.com/tech/new-year-fitness-plan-but-no-space-for-a-gym-exercise-bikes-for-small-rooms-under-rs-15000-m-amz-ws-e-10484780.html"
+      "https://www.ndtv.com/lifestyle/our-hormones-are-changing-namrata-purohit-on-why-women-need-to-change-their-fitness-routine-after-40-12521209"
     ],
-    "updated_at": "2026-12-27 21:13:08"
+    "updated_at": "2026-12-29 00:51:44"
+  },
+  {
+    "id": "06bf397431f0",
+    "sumber": "gnews.io",
+    "judul": "Manfaat Latihan Lunges untuk Otot Kaki dan Keseimbangan",
+    "ringkasan": "Latihan lunges terbukti efektif untuk memperkuat otot kaki serta meningkatkan keseimbangan dan mobilitas tubuh. Gerakan ini sangat dianjurkan untuk dimasukkan ke dalam menu latihan rutin.",
+    "tips": [
+      "Lakukan gerakan lunges secara rutin untuk memperkuat otot kaki.",
+      "Fokus pada keseimbangan tubuh saat melakukan gerakan.",
+      "Tingkatkan mobilitas dengan variasi latihan kaki yang tepat."
+    ],
+    "kategori": "kekuatan",
+    "gambar": "https://c.ndtvimg.com/2026-12/g5v3nyjgv_kuldeep-yadavs-lunges-workout_625x300_28_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+    "link_direct": "https://www.ndtv.com/health/kuldeep-yadavs-lunges-workout-7-fitness-benefits-of-adding-this-exercise-to-your-routine-12521906",
+    "link_sumber": [
+      "https://www.ndtv.com/health/kuldeep-yadavs-lunges-workout-7-fitness-benefits-of-adding-this-exercise-to-your-routine-12521906"
+    ],
+    "updated_at": "2026-12-29 00:51:44"
+  },
+  {
+    "id": "85bf1cacadc7",
+    "sumber": "gnews.io",
+    "judul": "Persiapan Mengikuti Lari Marathon untuk Pemula",
+    "ringkasan": "Lari marathon kini dapat diakses oleh berbagai tingkat kebugaran dengan pilihan jarak dari 3K hingga 21K. Artikel ini memberikan panduan bagi pelari pemula untuk memilih jarak yang tepat dan mulai berlatih.",
+    "tips": [
+      "Pilih jarak lari yang sesuai dengan tingkat kebugaran saat ini.",
+      "Mulai latihan secara bertahap dari jarak pendek.",
+      "Ikuti ajang lari seperti half marathon untuk menguji kemampuan."
+    ],
+    "kategori": "kardio",
+    "gambar": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-114118,resizemode-75,msid-137107890/news/india/mumbai-or-delhi-your-first-marathon-could-be-closer-than-you-think-heres-how-to-get-started.jpg",
+    "link_direct": "https://economictimes.indiatimes.com/news/india/mumbai-or-delhi-your-first-marathon-could-be-closer-than-you-think-heres-how-to-get-started/articleshow/137107890.cms",
+    "link_sumber": [
+      "https://economictimes.indiatimes.com/news/india/mumbai-or-delhi-your-first-marathon-could-be-closer-than-you-think-heres-how-to-get-started/articleshow/137107890.cms"
+    ],
+    "updated_at": "2026-12-29 00:51:44"
   }
 ]
